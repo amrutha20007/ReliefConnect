@@ -1,70 +1,120 @@
-# Getting Started with Create React App
+# ReliefConnect - Donation Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ReliefConnect is a web-based platform designed to connect **donors**, **recipients**, **logistics coordinators**, and **administrators** during crisis situations such as natural disasters or emergencies.  
+The platform enables donation of food, clothing, medicines, and other essentials, making distribution organized, transparent, and fast.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo  
+🔗 **Frontend Deployment:** https://inquisitive-dodol-bb0ce8.netlify.app/
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 👥 User Roles & Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Role | Features |
+|------|----------|
+| **Admin** | View all donations, track logistics status, manage platform activity |
+| **Donor** | Add donations, view donated items, track status |
+| **Recipient** | Request items, view available donations, track delivery |
+| **Logistics Coordinator** | Update delivery status (Picked → In Transit → Delivered) |
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🔐 Demo Login Credentials
 
-### `npm run build`
+| Role | Username | Password |
+|------|----------|----------|
+| Admin | `admin01` | `admin123` |
+| Donor | `donor01` | `donor123` |
+| Recipient | `recipient01` | `recipient123` |
+| Logistics | `logi01` | `logi123` |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Category | Technology |
+|----------|------------|
+| Frontend | React JS (Vite / CRA) |
+| UI Library | Material UI (MUI) |
+| State Management | React Context API |
+| Routing | React Router DOM |
+| Hosting | Netlify |
+| Version Control | Git + GitHub |
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📌 Features Implemented
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+✅ Role-based dashboards  
+✅ Username + Password authentication (mock login)  
+✅ Persistent state with context  
+✅ Status-based item tracking (Requested → Picked Up → In Transit → Delivered)  
+✅ Fully responsive UI with Material UI  
+✅ Clean routing structure  
+✅ Navbar with logout + role indicator  
+✅ GitHub hosted source code  
+✅ Netlify live deploy
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📂 Project Folder Structure
 
-## Learn More
+```
+reliefconnect/
+│── public/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── context/AppContext.js
+│   ├── App.js
+│   ├── index.js
+│── package.json
+│── README.md
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+[ ] Login Page  
+[ ] Donor Dashboard  
+[ ] Recipient Dashboard  
+[ ] Admin Dashboard  
+[ ] Logistics Dashboard  
+[ ] Deployment running in browser
+```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 🧬 How to Run Locally
 
-### Making a Progressive Web App
+```bash
+git clone https://github.com/amrutha20007/ReliefConnect.git
+cd ReliefConnect
+npm install
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🔮 Future Enhancements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+🔹 Real backend with Node + MongoDB  
+🔹 Email / OTP based real authentication  
+🔹 Donation drive scheduling  
+🔹 SMS / WhatsApp alert system  
+🔹 Analytics dashboard for admins  
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📝 License
+This project is for academic / learning purposes.
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 👤 Developed by  
+**AMRUTHA D.C.S**
+
